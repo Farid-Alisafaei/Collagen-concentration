@@ -1,7 +1,7 @@
 Running the simulations using the one-dimensional and three-dimensional computational tissue models
 
-----------------------------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
 
 
 Running the simulations using the one-dimensional computational tissue model
@@ -31,8 +31,8 @@ Files Included:
 - HeatmapPlot.m : the MATLAB code for simulations in Figure 1D of the main manuscript.
 
 
-----------------------------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
 
 
 Running the simulations using the three-dimensional computational tissue model
@@ -96,3 +96,4 @@ Files Included:
 
 - ***.inp: Abaqus input files for simulations of all experiment and cases.
 - CellMatrixModel_11272023.for: User subroutine UMAT code based on the theoretical model to define cell and tissue material properties and behavior.
+
